@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Security
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# Data (large files)
+data/raw/
+*.bin
+*.gguf
+*.safetensors
+
+# Misc
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Claude Code
+.claude/
+
+# Node
+node_modules/
+.next/
